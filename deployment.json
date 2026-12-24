@@ -1,0 +1,17 @@
+{
+  "network": "GenLayer Studio (studionet)",
+  "deployer": "0x930874049b35Bab688AE2D297dfDB399d7698f27",
+  "deploy_tx": "0xf9e53cbb876725a4f8f1ad814b0c39a158b5cdbb1a59e146fdc3f5e6bd229dcb",
+  "contract": "0x37D8675c0d9630e59C8f7Ae52AEd1B552F604AB4",
+  "explorer": "https://explorer-studio.genlayer.com/address/0x37D8675c0d9630e59C8f7Ae52AEd1B552F604AB4",
+  "register_supported_tx": "0x25d3173b38e9eaac8ad1232572d2b4971f692a277bce2ba3694c418f834f176b",
+  "resolve_supported_tx": "0x546f6f58076aa1be27c658284a625d222c36ca754c6f688c7c02242541f53d67",
+  "claim_1_verdict": "SUPPORTED",
+  "register_refuted_tx": "0xa9d3d2a5ec7307d05e7e631bf686040028da692f1a5819cd5be5f0cfb405f198",
+  "resolve_refuted_tx": "0x118d2271a310a79c41b7cbcf538a44299cb25d6eeaf52b1bf0c4ea3ee4d1afca",
+  "claim_2_verdict": "REFUTED",
+  "stats": {
+    "claims_registered": 2,
+    "claims_resolved": 2
+  }
+}
